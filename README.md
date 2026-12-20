@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi, I'm Avirat 👋
+
+3rd-year CSE student at **LNMIIT Jaipur**, building backend systems with **Java and Spring Boot**.
+
+- 💼 Ex-Software Engineering Intern at **TCS** (SBI Cards team): built two Spring Boot microservices with 21 REST APIs
+- 🔨 Working on: deeper testing and CI for [CardSense](https://github.com/aviratkaushik/cardsense)
+- 🧰 Java · Spring Boot · JPA/Hibernate · REST · MySQL · PostgreSQL · JUnit · Mockito · React
+- 🎯 Open to Summer 2027 SWE / backend internships
+
+📫 [LinkedIn](https://www.linkedin.com/in/aviratkaushik) · aviratkaushik@gmail.com
 
 <!--
 **aviratkaushik/aviratkaushik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
